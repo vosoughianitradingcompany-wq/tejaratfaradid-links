@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ارتباط با ما</title>
+  <meta name="description" content="ارتباط سریع با تیم ترخیص کالا: همه لینک‌ها در یک صفحه؛ واتساپ، تلگرام و اینستاگرام.">
+  <style>
+    body{
+      font-family:Tahoma,Arial;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      background:#f7f7f7;
+      margin:0;
+      padding:20px
+    }
+    .card{
+      background:#fff;
+      border-radius:12px;
+      padding:24px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.08);
+      max-width:420px;
+      width:100%;
+      text-align:center
+    }
+    h1{margin:0 0 10px;font-size:20px}
+    p{color:#666;margin:0 0 18px}
+    .btn{
+      display:block;
+      margin:10px auto;
+      padding:12px 16px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600
+    }
+    .wa{background:#25D366;color:#fff}
+    .tg{background:#0088cc;color:#fff}
+    .ig{background:#E1306C;color:#fff}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>همین الان با ما در ارتباط شو</h1>
+    <p>برای هر اقدام روی دکمه مورد نظر بزن</p>
+
+    <!-- لینک واتساپ -->
+    <a class="btn wa" href="https://wa.me/989912958532?text=سلام%20برای%20ترخیص%20کالا" target="_blank">پیام در واتساپ</a>
+
+    <!-- لینک تلگرام -->
+    <a class="btn tg" href="https://t.me/tejaratfaradid-tejaratfaradid2" target="_blank">ورود به تلگرام</a>
+
+    <!-- لینک اینستاگرام -->
+    <a class="btn ig" href="https://instagram.com/tejaratfaradid" target="_blank">بازدید اینستاگرام</a>
+  </div>
+</body>
+</html>
